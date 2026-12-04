@@ -13,6 +13,7 @@ export default {
   'side.confirm': '要清除你的测验进度吗？',
   'lang.label': '语言',
   'footer.text': '所有运算都在你的浏览器本地完成，不会向任何地方发送数据。本站是纯静态站点，可部署在 Cloudflare Pages 或 Workers 上。',
+  'footer.repo': 'GitHub 源码',
   'noscript': '本课程是交互式的，需要启用 JavaScript 才能运行。',
 
   // ---- hero ---------------------------------------------------------------

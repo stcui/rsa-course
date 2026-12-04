@@ -299,6 +299,7 @@ button.bit:hover { background: #ffffff22; }
 .congrats { margin-top: 24px; padding: 18px; border-radius: 14px; background: linear-gradient(135deg, #5fd38d22, #6ea8ff22); border: 1px solid var(--green); }
 
 .footer { padding: 40px 0 0; color: var(--muted); font-size: .85rem; }
+.footer p:last-child { margin-bottom: 0; }
 
 /* ---------- responsive ---------- */
 @media (max-width: 980px) {

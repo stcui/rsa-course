@@ -14,6 +14,7 @@ export default {
   'side.confirm': '¿Borrar tu progreso en los cuestionarios?',
   'lang.label': 'Idioma',
   'footer.text': 'Todo se ejecuta localmente en tu navegador: no se envía ningún dato a ninguna parte. Es un sitio estático que puede alojarse en Cloudflare Pages o Workers.',
+  'footer.repo': 'Código en GitHub',
   'noscript': 'Este curso es interactivo y necesita JavaScript para funcionar.',
 
   // ---- hero ---------------------------------------------------------------
