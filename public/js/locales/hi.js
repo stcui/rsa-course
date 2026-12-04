@@ -12,6 +12,7 @@ export default {
   'side.progress': '{done} / {total} पाठ पूरे',
   'side.reset': 'प्रगति रीसेट करें',
   'side.confirm': 'क्या आप अपनी क्विज़ प्रगति मिटाना चाहते हैं?',
+  'side.github': 'GitHub रिपॉज़िटरी',
   'lang.label': 'भाषा',
   'footer.text': 'सब कुछ आपके ब्राउज़र में ही चलता है — कोई डेटा कहीं नहीं भेजा जाता। यह एक स्टैटिक साइट है जिसे Cloudflare Pages या Workers पर होस्ट किया जा सकता है।',
   'footer.repo': 'GitHub पर स्रोत',

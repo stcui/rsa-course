@@ -12,6 +12,7 @@ export default {
   'side.progress': '{done} / {total} lessons complete',
   'side.reset': 'reset progress',
   'side.confirm': 'Clear your quiz progress?',
+  'side.github': 'GitHub repository',
   'lang.label': 'Language',
   'footer.text': 'Everything runs locally in your browser — no data is sent anywhere. Built as a static site that can be hosted on Cloudflare Pages or Workers.',
   'footer.repo': 'Source on GitHub',

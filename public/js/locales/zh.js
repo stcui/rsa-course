@@ -11,6 +11,7 @@ export default {
   'side.progress': '已完成 {done} / {total} 节课',
   'side.reset': '重置进度',
   'side.confirm': '要清除你的测验进度吗？',
+  'side.github': 'GitHub 仓库',
   'lang.label': '语言',
   'footer.text': '所有运算都在你的浏览器本地完成，不会向任何地方发送数据。本站是纯静态站点，可部署在 Cloudflare Pages 或 Workers 上。',
   'footer.repo': 'GitHub 源码',

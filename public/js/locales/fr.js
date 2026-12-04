@@ -8,6 +8,7 @@ export default {
   'side.progress': '{done} / {total} leçons terminées',
   'side.reset': 'réinitialiser la progression',
   'side.confirm': 'Effacer votre progression aux quiz ?',
+  'side.github': 'Dépôt GitHub',
   'lang.label': 'Langue',
   'footer.text': 'Tout s’exécute localement dans votre navigateur : aucune donnée n’est envoyée nulle part. Il s’agit d’un site statique pouvant être hébergé sur Cloudflare Pages ou Workers.',
   'footer.repo': 'Source sur GitHub',

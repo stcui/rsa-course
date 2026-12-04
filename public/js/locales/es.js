@@ -12,6 +12,7 @@ export default {
   'side.progress': '{done} / {total} lecciones completadas',
   'side.reset': 'reiniciar progreso',
   'side.confirm': '¿Borrar tu progreso en los cuestionarios?',
+  'side.github': 'Repositorio de GitHub',
   'lang.label': 'Idioma',
   'footer.text': 'Todo se ejecuta localmente en tu navegador: no se envía ningún dato a ninguna parte. Es un sitio estático que puede alojarse en Cloudflare Pages o Workers.',
   'footer.repo': 'Código en GitHub',
