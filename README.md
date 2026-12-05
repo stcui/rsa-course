@@ -3,6 +3,8 @@
 Ten short lessons, each with a live widget and a two-question quiz. Vanilla HTML/CSS/ES modules:
 no dependencies, no build step. Available in English, 中文, हिन्दी, Español and Français.
 
+**Live:** [rsa-course.stcui.workers.dev](https://rsa-course.stcui.workers.dev/)
+
 ## Lessons
 
 | # | Lesson | Widget |
